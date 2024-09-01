@@ -13,8 +13,8 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 8. Select option 2 in the menu to set the interface IP.
 * Select 1 again to pick the WAN interface
 * Do not use DHCP for the WAN IPv4 address
-* You are using a 24 bit subnet mask
-* Set the WAN to the upstream gateway
+* You are using a 24 bit subnet mask, 255.255.255.0
+* Set the WAN to the upstream gateway, 10.0.17.2.
 * Use the gateway as your IPv4 name server as well
 * We will not be using IPv6, respond no when asked about DHCP.
 * Press <ENTER> to bypass IPv6 configuration
@@ -22,7 +22,7 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 9. Select option 2 in the menu to set the other interfaces IP.
 * Select 2 to pick the LAN interface
 * We are not using DHCP
-* Your LAN IP Address is 10.0.5.2.  This is the same for every student.
+* Your LAN IP Address is 10.0.5.2. 
 * You are using a 24 bit subnet mask
 * You do not have an upstream LAN gateway (you are the gateway for the LAN).  Press <ENTER>
 * No DHCP
@@ -47,10 +47,14 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 4. You should be able to go into command prompt and run `whoami` and it should output NameOfVM\NameOfAdminAccount 
 5. Run `hostname` and it should output the NameOfVM
 6. Set the network configuration to this:
-> * IP address 10.0.5.100
-> * Subnet mask 255.255.255.0
-> * Default Gateway 10.0.5.2
-> * Preferred DNS server: 10.0.5.2
+* IP address:
+> * 10.0.5.100
+* Subnet mask:
+> * 255.255.255.0
+* Default Gateway:
+> * 10.0.5.2
+* Preferred DNS server: 
+> * 10.0.5.2
 
 
 
