@@ -1,11 +1,5 @@
 In this lab we got our working environment setup for SYS-255-01. This included getting Pfsense firewall running and getting admin accounts setup on our Windows VM. We also got the two VMs "wired together" using network adapters in Vsphere 
 
-**Links to Differnt Parts of the Page**
-[[How to setup Pfsense]]
-[[Setting up the Windows VM]]
-[[Firewall GUI Configuration]]
-[[Final Testing Steps]]
-
 
 # How to setup Pfsense
 
@@ -53,10 +47,10 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 4. You should be able to go into command prompt and run `whoami` and it should output NameOfVM\NameOfAdminAccount 
 5. Run `hostname` and it should output the NameOfVM
 6. Set the network configuration to this:
-IP address 10.0.5.100
-Subnet mask 255.255.255.0
-Default Gateway 10.0.5.2
-Preferred DNS server: 10.0.5.2
+> * IP address 10.0.5.100
+> * Subnet mask 255.255.255.0
+> * Default Gateway 10.0.5.2
+> * Preferred DNS server: 10.0.5.2
 
 
 
@@ -82,6 +76,8 @@ Preferred DNS server: 10.0.5.2
 1. Go back into the VM that the firewall is hosted on, go into the shell and run `ping -c 1 google.com` to check that it is connected to the internet. 
 2. Go back into the Windows VM, go into the command prompt and run `ping -n 1 google.com` to check that it is connected to the internet. And/also go into the browser and try to connect to a website like google.com to check the connection. 
 
+# Conclusion
+In this lab I learned how to use Pfsense firewall, how to configure virtual hardware, prefixes to the `ping` command to limit the amount of packets sent and how to configure network in Windows. I liked this lab I learned a lot and it was enjoyable.
 
 
 
@@ -89,5 +85,9 @@ Preferred DNS server: 10.0.5.2
 
 
 
-
-
+**Links to Differnt Parts of the Page**
+[[How to setup Pfsense]]
+[[Setting up the Windows VM]]
+[[Firewall GUI Configuration]]
+[[Final Testing Steps]]
+[[Conclusion]]
