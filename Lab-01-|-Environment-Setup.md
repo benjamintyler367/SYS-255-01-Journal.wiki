@@ -1,4 +1,5 @@
-In this lab we got our working environment setup for SYS-255-01. This included getting Pfsense firewall running and getting admin accounts setup on our Windows VM. 
+In this lab we got our working environment setup for SYS-255-01. This included getting Pfsense firewall running and getting admin accounts setup on our Windows VM. We also got the two VMs "wired together" using network adapters in Vsphere 
+
 
 
 **How to setup Pfsense**
@@ -31,6 +32,7 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 * Do not revert to HTTP
 
 
+
 **Setting up the Windows VM**
 
 1. Set your LAN for the Windows machine. 
@@ -52,7 +54,9 @@ Default Gateway 10.0.5.2
 Preferred DNS server: 10.0.5.2
 
 
+
 **Firewall GUI Configuration**
+
 1. Access the firewall from your VM by putting the firewalls LAN IP address in the search bar. 
 2. Login using the provided password and start the setup wizard.
 3. Select these options in the setup wizard. 
@@ -65,6 +69,13 @@ Preferred DNS server: 10.0.5.2
 > * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
 * System / User Manager:  Set Root Password
 > * Up to you. If you set it, then you need to remember it!
+
+
+
+**Final Testing Steps**
+
+1. Go back into the VM that the firewall is hosted on, go into the shell and run `ping -c 1 google.com` to check that it is connected to the internet. 
+2. Go back into the Windows VM, go into the command prompt and run `ping -n 1 google.com` to check that it is connected to the internet. And/also go into the browser and try to connect to a website like google.com to check the connection. 
 
 
 
