@@ -1,10 +1,10 @@
 In this lab we got our working environment setup for SYS-255-01. This included getting Pfsense firewall running and getting admin accounts setup on our Windows VM. We also got the two VMs "wired together" using network adapters in Vsphere 
 
 **Links to Differnt Parts of the Page**
-[[# How to setup Pfsense]]
-[[# Setting up the Windows VM]]
-[[# Firewall GUI Configuration]]
-[[# Final Testing Steps]]
+[[How to setup Pfsense]]
+[[Setting up the Windows VM]]
+[[Firewall GUI Configuration]]
+[[Final Testing Steps]]
 
 
 # How to setup Pfsense
