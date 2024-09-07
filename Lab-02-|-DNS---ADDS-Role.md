@@ -38,3 +38,32 @@
 7. Go back into reverse lookup zones, click on the folder in there, and refresh, there should be 2 new items in there. 
 
 # Create Named Domain Users on ad01
+1. Go back into server manager, go into the AD DS section, right-click on the server named "AD02-Benjamin", select the option "Active directory users and computers". 
+2. Go into the domain folder then the users folder and add a new user. 
+3. Configure the new user as follows:
+> * First Name: benjamin
+> * Last Name: tyler
+> * Full Name: benjamin tyler (adm)
+> * User logon name: benjamin.tyler-adm
+4. Set the password, I disabled "User must change password at next logon" just to save a little time. 
+5. Right-click on your new user and select add to group. Under "Enter the object names to select" enter "Domain Admins"
+6. Create another user but we will not add it to the "Domain Admins" group. Configure this user this way:
+> * First Name: benjamin
+> * Last Name: tyler
+> * Full Name: benjamin tyler
+> * User logon name: benjamin.tylerbern
+
+# Wks01 Prep
+1. Change the preferred DNS to 10.0.5.5
+2. Run the following commands in powershell to check connectivity. 
+![wks01 double checks](https://github.com/user-attachments/assets/13986d60-a34c-42dc-a140-d3a65675c469)
+
+# Joining WKS01 to the New Domain
+1. To get to the following page go to: control panel -> system and security -> system -> advanced system settings -> computer name -> click change next to rename computer.
+2. Change the domain to benjamin
+3. Use the username and password for the -adm account we made earlier. 
+4. You should be prompted with a welcome to the domain message, restart the box now. 
+5. Log back in using your credentials, my username was "benjamin.tyler@benjamin". 
+
+
+
