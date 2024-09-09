@@ -1,8 +1,20 @@
 # Lab Information
+In this lab we setup our DNS server on our windows server 2019 box. We also learned how to create domain users and implemented it on our wks01 box. 
 
 # AD (Active Directory)
+Active directory is a directory management service made by Microsoft for Windows server 2019. It allows users and databases to connect so that servers and clients can get their work done with no downtime.  
 
 # DNS
+A DNS is the phone book of the internet, it stores domain names of websites on the internet. DNS stands for Domain Name System. 
+
+Common DNS Records:
+* 1. TXT record: This allows us to put text in our DNS. 
+* 1. NS record: Tells the DNS which nameservers should deal with that specific request. 
+* 1. CNAME: With CNAME you can point one domain directly into another.
+* 1. SRV record: The SRV record shows the location of the server. 
+* 1. CAA record: Tells the DNS what specific certificate authorities to use for a certificate. 
+* 1. AAAA record: Points to the ipv6 address for a domain. 
+
 
 # Prerequisites
 * Make sure your workstation can ping an address like Champlain.edu or google.com via the default gateway, which is the firewall we set up previously. 
@@ -71,6 +83,5 @@
 4. You should be prompted with a welcome to the domain message, restart the box now. 
 5. Log back in using your credentials, my username was "benjamin.tyler@benjamin". 
 
-# Conclusion
 
 
