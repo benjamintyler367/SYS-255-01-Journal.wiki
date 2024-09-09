@@ -71,5 +71,6 @@
 4. You should be prompted with a welcome to the domain message, restart the box now. 
 5. Log back in using your credentials, my username was "benjamin.tyler@benjamin". 
 
+# Conclusion
 
 
