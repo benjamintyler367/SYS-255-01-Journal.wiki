@@ -90,7 +90,7 @@ In this lab I learned how to use Pfsense firewall, how to configure virtual hard
 
 
 **Links to Differnt Parts of the Page**
-[[How to setup Pfsense]]
+[[# How to setup Pfsense]]
 [[Setting up the Windows VM]]
 [[Firewall GUI Configuration]]
 [[Final Testing Steps]]
