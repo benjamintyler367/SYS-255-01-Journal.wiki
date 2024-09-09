@@ -1,3 +1,9 @@
+# Lab Information
+
+# AD (Active Directory)
+
+# DNS
+
 # Prerequisites
 * Make sure your workstation can ping an address like Champlain.edu or google.com via the default gateway, which is the firewall we set up previously. 
 
