@@ -82,16 +82,3 @@ In this lab we got our working environment setup for SYS-255-01. This included g
 
 # Conclusion
 In this lab I learned how to use Pfsense firewall, how to configure virtual hardware, prefixes to the `ping` command to limit the amount of packets sent and how to configure network in Windows. I liked this lab I learned a lot and it was enjoyable.
-
-
-
-
-
-
-
-**Links to Differnt Parts of the Page**
-[[# How to setup Pfsense]]
-[[Setting up the Windows VM]]
-[[Firewall GUI Configuration]]
-[[Final Testing Steps]]
-[[Conclusion]]
