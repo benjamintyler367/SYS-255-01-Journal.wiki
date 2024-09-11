@@ -1,5 +1,5 @@
 # Introduction
-In this lab we will be configuring our DHCP server which is running Rocky Linux. In this lab we will cover, adding privileged users, network testing, DNS configuration, remote access, how to get around sudo and command history. 
+In this lab we will be configuring our DHCP server which is running Rocky Linux. In this lab we will cover, adding privileged users, network testing, DNS configuration, remote access, how to get around sudo and command history. Before you start ameke sure your VM is on the LAN, not the WAN.
 
 #What is DHCP
 DHCP is a network management protocol to automate assigning IP addresses and other needed network parameters. 
@@ -15,5 +15,36 @@ DHCP is a network management protocol to automate assigning IP addresses and oth
 
 # How to add a privileged user:
 1. Turn on your machine and login using the provided username and password. 
-2. Enter `useradd -m -g wheel **username**`
-3. Enter `passwd **username**` and set your desired password. 
+2. Enter `useradd -m -g wheel username`.
+3. Enter `passwd username` and set your desired password. 
+4. Logout of the current account your in and login to the account you just created. 
+
+# Add this VM to the DNS
+1. Go into your AD vm. 
+2. Go into server manager.
+3. Go to the DNS tab.
+4. Right click on the server and click on DNS manager. 
+5. Go into forward lookup zones then yourname.local.
+6. Right click below where the items are and click "New Host (A AAA)".
+7. Fill in the needed information. 
+
+#Network Test
+1. Ping your firewall, AD machine and google.com.
+2. If everything goes through your good. 
+
+#
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
