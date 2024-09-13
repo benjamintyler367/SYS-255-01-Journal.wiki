@@ -33,13 +33,13 @@ DHCP is a network management protocol to automate assigning IP addresses and oth
 2. If everything goes through your good. 
 3. Go to your workstation machine and ping your DHCP machine only using the hostname. 
 
-#SSH
+# SSH
 1. To use SSH go into your workstation machine and run the command to SSH into your DHCP machine, mine was: `ssh benjamin@dhcp01-benjamin` 
 2. If its your first time connecting it will ask you to authenticate, authenticate by entering yes when prompted to. 
 3. Login using your password when prompted to. 
 4 You should be in your machine now. 
 
-#Command History
+# Command History
 1. To access command history enter `history | head -n 10` this shows the last 10 commands entered. 
 
 
