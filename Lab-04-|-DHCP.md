@@ -14,6 +14,7 @@ Install PuTTY if SSH is bugging out. But if SSH is working fine just use that an
 3. In that file enter this: 
 
 ![image](https://github.com/user-attachments/assets/6204d715-83f6-4e68-9697-d8011f3e2d3b)
+
 4. After your done with your changes save and quit. 
 5. Start DHCP services by entering `sudo systemctl start dhcpd`.
 6. Enable it to start on startup by entering `sudo systemctl enable dhcpd`.
@@ -25,11 +26,16 @@ Install PuTTY if SSH is bugging out. But if SSH is working fine just use that an
 3. Enter `firewall-cmd --reload` to reload the firewall so the changes can be applied. 
 4. Enter `firewall-cmd --list-all` to see if the changes you made were applied to the firewall. 
 
+# Windows 10 DHCP Client 
+1. Go into WkS01 and reconfigure IPv4 (TCP/IPv4) Properties by going into Ethernet0 2 Status, then Ethernet0 2 Properties and then IPv4 (TCP/IPv4) Properties. Set it to obtain an IP address automatically and obtain the DNS server address automatically. 
+2. Then do `ipconfig /all` in PowerShell to see if you're connected to the DHCP server whose address is 10.0.5.3. 
 
+# Change DHCP Lease Time
+1. Go into the `dhcp.conf` file and add:
 
-
-
-
+`default-lease-time 3600;
+max-lease-time 14400;
+`
 
 
 
