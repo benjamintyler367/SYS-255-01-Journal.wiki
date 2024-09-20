@@ -37,9 +37,8 @@ Install PuTTY if SSH is bugging out. But if SSH is working fine just use that an
 
 `max-lease-time 14400;`
 
+Right after the things we added earlier but still inside the curly bracket. 
 
 
 
-
-journalctl -u dhcpd
 
