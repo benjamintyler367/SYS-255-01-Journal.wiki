@@ -12,6 +12,7 @@ Install PuTTY if SSH is bugging out. But if SSH is working fine just use that an
 1. Enter `sudo -i` to go into your sudoers profile.
 2. Enter `vi /etc/dhcp/dhcpd.conf` to get into your DHCP configuration file so that you can configure your server. 
 3. In that file enter this: 
+
 ![image](https://github.com/user-attachments/assets/6204d715-83f6-4e68-9697-d8011f3e2d3b)
 4. After your done with your changes save and quit. 
 5. Start DHCP services by entering `sudo systemctl start dhcpd`.
