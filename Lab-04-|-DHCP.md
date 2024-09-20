@@ -33,9 +33,9 @@ Install PuTTY if SSH is bugging out. But if SSH is working fine just use that an
 # Change DHCP Lease Time
 1. Go into the `dhcp.conf` file and add:
 
-`default-lease-time 3600;
-max-lease-time 14400;
-`
+`default-lease-time 3600;`
+
+`max-lease-time 14400;`
 
 
 
