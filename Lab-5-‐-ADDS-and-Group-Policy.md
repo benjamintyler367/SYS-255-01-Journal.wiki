@@ -1,7 +1,7 @@
 # Overview
 Create an organizational unit in the created domain, create a group policy that enforces various option and apply settings to the groups and computers in the newly created OU. 
 
-#OU Structure Creation 
+# OU Structure Creation 
 1. Go into server manager and into Local Server tab. 
 2. Click on tools and click on Active directory users and computers.
 3. Create an OU called SYS255. 
