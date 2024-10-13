@@ -44,6 +44,64 @@ Create an organizational unit in the created domain, create a group policy that 
 4. Right click on the rule that we just made and click edit.
 5. Scroll down till you see Interactive logon: Dont display lat signed-in Properties and disable it. 
 
+# Instrctuions from perplexity ai on how to get deliverable #5
+To map the S:\ drive to the \FS01\Sales share for all users in the Sales-Users group using Group Policy, follow these steps:
+Create and Configure the Group Policy Object
+
+    Open the Group Policy Management Console (gpmc.msc) on a domain controller or management workstation
+    .
+    In the Group Policy Management console, navigate to the Group Policy Objects container
+    .
+    Right-click on Group Policy Objects and select "New" to create a new GPO. Name it "Sales Drive Mapping"
+    .
+    Right-click the new GPO and select "Edit" to open the Group Policy Management Editor
+    .
+    Navigate to User Configuration > Preferences > Windows Settings > Drive Maps
+    .
+    Right-click in the right pane and select New > Mapped Drive
+    .
+
+Configure the Mapped Drive Settings
+In the New Drive Properties dialog:
+
+    Set the following options on the General tab
+    :
+        Action: Create
+        Location: \FS01\Sales
+        Reconnect: Checked
+        Label as: Sales Share
+        Drive Letter: S:
+    On the Common tab, check "Run in logged-on user's security context" and "Item-level targeting"
+    
+    .
+    Click the "Targeting" button to open the Targeting Editor
+    .
+    In the Targeting Editor:
+        Click "New Item" and select "Security Group"
+        In the "Group" field, enter "Sales-Users"
+        Click OK to close the Targeting Editor
+    Click OK to save the mapped drive settings.
+
+Link and Apply the GPO
+
+    In the Group Policy Management console, locate the OU containing the user accounts
+    .
+    Right-click the OU and select "Link an Existing GPO"
+    .
+    Choose the "Sales Drive Mapping" GPO you created earlier.
+    The policy will apply automatically within 90 minutes, or you can force an update using gpupdate /force on client machines
+    .
+
+Verify the Mapping
+To verify the drive mapping:
+
+    Have a user in the Sales-Users group log in to their workstation.
+    Open File Explorer and check for the presence of the S: drive
+    .
+    The drive should be labeled "Sales Share" and point to \FS01\Sales.
+
+By following these steps, you've successfully created a Group Policy to map the S:\ drive to the \FS01\Sales share for all users in the Sales-Users group. This approach ensures that only the intended users receive the drive mapping, and it can be easily managed and updated through Group Policy in the future.
+
 
 
 
