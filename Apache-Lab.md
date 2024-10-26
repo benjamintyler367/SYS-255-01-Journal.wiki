@@ -18,6 +18,28 @@ Go into nmtui and confgure your network like this:
 1. Run `sudo dnf install -y realmd sssd oddjob oddjob-mkhomedir adcli samba-common-tools krb5-workstation`
 2. Configure the AD DNS by running:
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ``sudo nmcli connection modify ens192 ipv4.dns 10.0.5.6``
 
 ``sudo nmcli connection down ens192; sudo nmcli connection up ens192``
