@@ -40,6 +40,7 @@ and
 
 `firewall-cmd --permanent --add-service=https`
 
+`firewall-cmd --reload`
 
 
 
